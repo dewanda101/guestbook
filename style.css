@@ -1,0 +1,141 @@
+/* ===================================================== */
+/* STYLE UNTUK SELURUH HALAMAN (BODY) */
+/* ===================================================== */
+body {
+    /* Mengatur jenis huruf utama halaman */
+    font-family: Arial, sans-serif;
+
+    /* Memberikan warna background abu-abu muda */
+    /* Agar tidak terlalu polos putih */
+    background-color: #f4f6f9;
+}
+
+
+/* ===================================================== */
+/* CONTAINER UTAMA */
+/* ===================================================== */
+.container {
+
+    /* Lebar maksimum konten */
+    width: 600px;
+
+    /* margin: 30px auto;
+       30px = jarak atas & bawah
+       auto = agar posisi ke tengah horizontal */
+    margin: 30px auto;
+
+    /* Warna background putih untuk area utama */
+    background: white;
+
+    /* Jarak isi ke tepi dalam (ruang di dalam kotak) */
+    padding: 20px;
+
+    /* Membuat sudut kotak melengkung */
+    border-radius: 8px;
+
+    /* Memberikan efek bayangan agar terlihat seperti kartu */
+    box-shadow: 0 0 10px #ccc;
+}
+
+
+/* ===================================================== */
+/* INPUT DAN TEXTAREA */
+/* ===================================================== */
+input, textarea {
+
+    /* Lebar 100% agar mengikuti container */
+    width: 100%;
+
+    /* Jarak dalam agar teks tidak menempel */
+    padding: 8px;
+
+    /* Memberikan jarak atas antar input */
+    margin-top: 5px;
+}
+
+
+/* ===================================================== */
+/* STYLE DASAR UNTUK SEMUA BUTTON */
+/* ===================================================== */
+button {
+
+    /* Jarak dalam tombol */
+    padding: 8px 15px;
+
+    /* Menghilangkan garis tepi default */
+    border: none;
+
+    /* Membuat sudut tombol melengkung */
+    border-radius: 5px;
+
+    /* Mengubah cursor jadi tangan saat hover */
+    cursor: pointer;
+}
+
+
+/* ===================================================== */
+/* TOMBOL SUBMIT (KIRIM) */
+/* ===================================================== */
+.btn-submit {
+
+    /* Warna hijau (biasanya berarti aksi positif) */
+    background-color: #28a745;
+
+    /* Warna teks putih */
+    color: white;
+}
+
+
+/* ===================================================== */
+/* TOMBOL HAPUS */
+/* ===================================================== */
+.btn-delete {
+
+    /* Warna merah (biasanya berarti aksi bahaya) */
+    background-color: red;
+
+    /* Warna teks putih */
+    color: white;
+
+    /* Ukuran huruf lebih kecil agar tidak terlalu besar */
+    font-size: 12px;
+}
+
+
+/* ===================================================== */
+/* PESAN SUKSES */
+/* ===================================================== */
+.success {
+
+    /* Warna hijau untuk pesan berhasil */
+    color: green;
+
+    /* Membuat teks lebih tebal */
+    font-weight: bold;
+}
+
+
+/* ===================================================== */
+/* PESAN ERROR */
+/* ===================================================== */
+.error {
+
+    /* Warna merah untuk pesan error */
+    color: red;
+
+    /* Membuat teks lebih tebal */
+    font-weight: bold;
+}
+
+
+/* ===================================================== */
+/* ITEM DATA TAMU */
+/* ===================================================== */
+.guest-item {
+
+    /* Garis bawah tipis untuk memisahkan antar tamu */
+    border-bottom: 1px solid #ddd;
+
+    /* Jarak atas & bawah antar data */
+    padding: 10px 0;
+}
